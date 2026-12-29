@@ -23,6 +23,15 @@ style: |
 3. (GitHub Desktop) Commit
 4. (GitHub Desktop) Push
 
+---
+
+# 도구별 역할
+1. WorkFlowy → Project Management
+2. GoogleSheet → Gantt (Auto)
+3. Obsidian → Notes (Second Brain) & Markdown Presentation
+4. GitHub Desktop
+5. VS Code → Programming with Claude Code
+
 --- 
 
 # Project B
