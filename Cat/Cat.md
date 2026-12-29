@@ -17,28 +17,22 @@ style: |
   section.cover { background: #5b34b5; color: #fff; }
   section.cover h1, section.cover h2 { color: #fff; font-size: 68px; }
 ---
-# Project A
-- Task 1
-	- 잘 바뀐다 이제
-	- 드디어 ㅠㅜ 세팅 완료
-	  Subtask 333
-	  내용 넣기.
-- Task 2
-	1. 전혀 바뀌지 않았음
-	2. 왜일까...
-- Task 3
+# Obsidian Presentation
+1. (Obsidian) 마크다운 PPT 작성
+2. (Obsidian) Export HTML
+3. (GitHub Desktop) Commit
+4. (GitHub Desktop) Push
 
 --- 
 
 # Project B
 - 내용 4
 	- 세부내용 1
-		- 세부내용 2
-		- ![w:300 bg right:30%](Cat.avif)
+	- 세부내용 2
+		![w:300 bg right:30%](Cat.avif)
 	- 세부내용 3
 - 내용 5
 - [네이버](https://www.naver.com)
-- [261229_2058_GitHub_Your free Copilot access is ready](261229_2058_GitHub_Your%20free%20Copilot%20access%20is%20ready.md)
 
 ---
 
