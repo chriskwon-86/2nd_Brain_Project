@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>발표 목록</title>
-<!-- 저장소에 올린 html 발표를 자동으로 찾아 목록으로 보여 줍니다. 발표를 추가해도 이 파일은 고칠 필요가 없습니다. -->
+<!-- ★ 버전: v1.1 (2026-12-30) — '열기' 버튼 추가
+     저장소에 올린 html 발표를 자동으로 찾아 목록으로 보여 줍니다. 발표를 추가해도 이 파일은 고칠 필요가 없습니다. -->
 <style>
   body { margin: 0; background: #f6f4fb; color: #26222f; font-family: Pretendard, 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; line-height: 1.5; }
   main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
@@ -14,7 +15,9 @@
   .item a { color: #26222f; font-size: 18px; font-weight: 700; text-decoration: none; }
   .item a:hover { color: #5b34b5; }
   .item small { display: block; color: #777; overflow-wrap: anywhere; }
-  button { flex: none; border: 0; border-radius: 8px; padding: 10px 14px; background: #5b34b5; color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
+  button, .item a.open { flex: none; border: 0; line-height: 1.5; border-radius: 8px; padding: 10px 14px; background: #5b34b5; color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
+  .item a.open { font-weight: 400; background: #ece6fa; color: #5b34b5; }
+  .item a.open:hover { background: #ddd2f6; }
 </style>
 </head>
 <body>
@@ -44,7 +47,8 @@
         b.textContent = '복사됨'; setTimeout(function () { b.textContent = '링크 복사'; }, 1500);
       }, function () { prompt('아래 주소를 복사하세요', url); });
     };
-    box.appendChild(a); box.appendChild(s); row.appendChild(box); row.appendChild(b); list.appendChild(row);
+    var o = document.createElement('a'); o.className = 'open'; o.href = url; o.target = '_blank'; o.textContent = '열기';
+    box.appendChild(a); box.appendChild(s); row.appendChild(box); row.appendChild(o); row.appendChild(b); list.appendChild(row);
   }
 
   fetch('https://api.github.com/repos/' + owner + '/' + repo + '/git/trees/HEAD?recursive=1')
