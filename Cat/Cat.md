@@ -24,8 +24,8 @@ style: |
 	  Subtask 333
 	  내용 넣기.
 - Task 2
-	1. Subtask 1
-	2. Subtask 2
+	1. 전혀 바뀌지 않았음
+	2. 왜일까...
 - Task 3
 
 --- 
