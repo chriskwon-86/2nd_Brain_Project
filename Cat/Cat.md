@@ -17,10 +17,10 @@ style: |
   section.cover { background: #5b34b5; color: #fff; }
   section.cover h1, section.cover h2 { color: #fff; font-size: 68px; }
 ---
-# Project AAAA
+# Project A
 - Task 1
-	- Subtask 111
-	- Subtask 222
+	- 잘 바뀐다 이제
+	- 드디어 ㅠㅜ 세팅 완료
 	  Subtask 333
 	  내용 넣기.
 - Task 2
