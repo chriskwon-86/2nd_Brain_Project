@@ -3,6 +3,7 @@ marp: true
 theme: default
 paginate: true
 title: 같이 배우고, 같이 쌓기
+header: '[☰ 목차](#2)'
 style: |
   section {
     font-family: 'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
@@ -17,6 +18,8 @@ style: |
   pre { font-size: 23px; }
   section::after { font-size: 20px; color: #444; background: rgba(255,255,255,0.85); padding: 2px 12px; border-radius: 6px; right: 24px; bottom: 20px; }
   footer { font-size: 15px; color: #777; }
+  header { left: auto; right: 24px; top: 20px; font-size: 18px; }
+  header a { display: inline-block; padding: 4px 14px; border-radius: 6px; background: #efe9fb; color: #5b34b5; text-decoration: none; }
   section.cover { background: #5b34b5; color: #fff; }
   section.cover h1, section.cover h2 { color: #fff; font-size: 68px; }
   section.cover p { font-size: 32px; }
@@ -26,6 +29,7 @@ style: |
 
 <!-- _class: cover -->
 <!-- _paginate: false -->
+<!-- _header: '' -->
 <!-- _footer: '사진: Unsplash' -->
 
 ![bg brightness:0.4](https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1920&q=80)
@@ -33,6 +37,22 @@ style: |
 ## Second Brain Project
 
 Weekly Presentation using Obsidian & GitHub
+
+---
+
+<!-- _header: '' -->
+
+## 목차
+
+| 본문 | 참고: 세팅과 발표 | 참고: LLM Wiki와 Anki |
+| --- | --- | --- |
+| [LLM Wiki란?](#3) (3~6) | [1. 깃허브 연결과 보관함](#18) (18) | [6. LLM Wiki 폴더 구조](#23) (23) |
+| [노트로 발표하기](#7) (7~9) | [2. 옵시디언 설정](#19) (19) | [7. LLM Wiki 첫 실행 순서](#24) (24) |
+| [도구와 저장소](#10) (10~12) | [3. 수정 및 반영 순서](#20) (20) | [8. Anki와 옵시디언 나눠 쓰기](#25) (25) |
+| [매주 운영과 예시](#13) (13~15) | [4. 한 줄씩 나오게 하기](#21) (21) | [9. Wiki 노트로 Anki 카드 만들기](#26) (26) |
+| [앞으로 할 일](#16) (16~17) | [5. 그리면서 발표하기](#22) (22) | [10. Anki로 가져오기와 카드 원칙](#27) (27) |
+
+- 괄호 안은 슬라이드 번호. 내보낸 HTML에서 **제목을 누르면 바로 이동**
 
 ---
 
@@ -362,7 +382,8 @@ GitHub Desktop에서 기억할 동작도 **두 개**
 ├─ wiki/          ← Wiki: AI가 쓰고 갱신
 │   ├─ index.md   ← 목차
 │   └─ log.md     ← 작업 기록
-└─ slides/        ← 매주 발표자료 (Marp)
+├─ slides/        ← 매주 발표자료 (Marp)
+└─ anki/          ← AI가 만든 Anki 카드 파일
 ```
 
 - 틀린 내용은 위키를 직접 고치지 말고 **원본을 추가하거나 규칙을 고쳐 다시 정리**
@@ -381,3 +402,51 @@ GitHub Desktop에서 기억할 동작도 **두 개**
 5. 2주에 한 번 **"위키를 lint 해 줘"**
 
 ### ※ 둘이 동시에 ingest 하지 않기 (목차와 기록이 충돌함)
+
+---
+
+## [참고 8] Anki와 옵시디언 나눠 쓰기
+
+| 도구 | 맡길 일 | 방법 |
+| --- | --- | --- |
+| **Anki** | **외울 것** (매일, 폰으로) | AI가 만든 카드 파일 가져오기 |
+| **옵시디언** | **다시 읽을 것** (투자 원칙 등) | 노트에 `#review` → 노트 전체를 복습 일정에 |
+| **옵시디언** | **읽다가 만드는 즉석 카드** | `#flashcards` 노트에 `질문::답` 한 줄 |
+| **옵시디언** | **발표 직후 퀴즈** | 발표 노트에 카드 몇 개 → 화면 공유로 같이 풀기 |
+
+- 옵시디언 플러그인: [Spaced Repetition](https://community.obsidian.md/plugins/obsidian-spaced-repetition) (st3v3nmw)
+- 옵시디언 카드의 장점: 틀리면 **바로 옆의 원문**을 볼 수 있음
+- **같은 카드를 양쪽에서 복습하지 않기**: 기록이 따로 쌓여 일이 두 배
+
+---
+
+## [참고 9] Wiki 노트로 Anki 카드 만들기
+
+Claude Code로 **저장소 폴더**를 열고 그대로 붙여넣기
+
+```
+wiki 폴더에서 이번 주에 추가되거나 바뀐 노트를 읽고 Anki 카드를 만들어줘.
+- 노트당 최대 5장, 오래 기억할 가치가 있는 것만
+- 카드 하나에 사실 하나만 묻기
+- 노트에 없는 내용은 넣지 않기
+- 기존 anki 폴더의 카드와 겹치는 질문은 빼기
+- 탭으로 구분: 질문, 답, 출처 노트 이름
+- 첫 줄에 #separator:tab 넣기
+- anki/날짜.txt (UTF-8)로 저장
+```
+
+- 엑셀(.xlsx)은 Anki가 바로 못 읽음 → 처음부터 **텍스트 파일(.txt)** 로
+
+---
+
+## [참고 10] Anki로 가져오기와 카드 원칙
+
+1. 만들어진 카드를 **사람이 먼저 훑어보기**: 틀리거나 시시한 카드는 삭제
+   - 틀린 카드는 **틀린 채로 외워짐**
+2. PC용 Anki → **파일 → 가져오기** → `anki/날짜.txt` 선택
+   - 출처도 보려면 노트 유형에 **'출처' 필드** 추가 (처음 한 번)
+3. **동기화** → 폰과 아이패드에서 복습
+
+- **Wiki 전체를 카드로 만들지 않기**: 세컨드 브레인은 안 외워도 되게 하려고 만드는 것
+- 카드로 만들 것: 용어, 핵심 숫자, 판단 기준처럼 **대화 중에 바로 떠올라야 하는 것**
+- 노트가 **10개쯤** 모이면 시작 → **2주** 동안 실제로 복습하는지 보고 계속할지 결정
