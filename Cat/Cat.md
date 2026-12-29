@@ -17,7 +17,7 @@ style: |
   section.cover { background: #5b34b5; color: #fff; }
   section.cover h1, section.cover h2 { color: #fff; font-size: 68px; }
 ---
-# Project A
+# Project AAAA
 - Task 1
 	- Subtask 111
 	- Subtask 222
