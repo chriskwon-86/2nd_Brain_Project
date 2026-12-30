@@ -48,6 +48,9 @@ style: |
   section::after { font-size: 15px; color: #8A92A6; right: 32px; bottom: 20px; font-weight: 600; }
 
   section { background-image: linear-gradient(rgba(244, 246, 250, 0.90), rgba(244, 246, 250, 0.90)), url('https://images.unsplash.com/photo-1723306743338-04d754fa88e7?w=1920&q=70&auto=format&fit=crop'); background-size: cover; background-position: center; }
+  section.full { padding: 0; background-image: none; }
+  section.full p { margin: 0; }
+  section.full img { display: block; width: 1280px; height: 720px; max-width: none; margin: 0; border-radius: 0; box-shadow: none; }
   section.cover, section.chapter { background: var(--navy); color: #fff; justify-content: center !important; place-content: center normal !important; }
   section.lead { justify-content: center !important; place-content: center normal !important; }
   section.cover h1 { font-size: 62px; font-weight: 800; line-height: 1.25; color: #fff; }
@@ -119,10 +122,10 @@ style: |
 
 | 도입 | 세 갈래 | 결정 | 마무리 |
 | --- | --- | --- | --- |
-| [전문가들의 2026년 예측](#3) (3) | [금리: 내가 빌릴 돈의 값](#6) (6~9) | [2026년을 읽었다](#19) (19) | [세상을 읽는 이유](#21) (21) |
-| [솔직한 출발점](#4) (4) | [호황: 간 곳, 가지 않은 곳](#10) (10~13) | [이제 2027년을 정한다](#20) (20) | [자유 대화](#22) (22) |
-| [2026년을 읽는 세 갈래](#5) (5) | [AI: 월급 대신 남는 것](#14) (14~17) | | [다음 Weekly Talks](#23) (23) |
-| | [지도 한 장](#18) (18) | | [참고: 정세, 주가, 용어, 출처](#24) (24~28) |
+| [전문가들의 2026년 예측](#3) (3) | [금리: 내가 빌릴 돈의 값](#6) (6~9) | [2026년을 읽었다](#19) (19) | [세상을 읽는 이유](#21) (21) · [요약 두 장](#22) (22~23) |
+| [솔직한 출발점](#4) (4) | [호황: 간 곳, 가지 않은 곳](#10) (10~13) | [이제 2027년을 정한다](#20) (20) | [자유 대화](#24) (24) |
+| [2026년을 읽는 세 갈래](#5) (5) | [AI: 월급 대신 남는 것](#14) (14~17) | | [다음 Weekly Talks](#25) (25) |
+| | [지도 한 장](#18) (18) | | [참고: 정세, 주가, 용어, 출처](#26) (26~30) |
 
 ##### 괄호 안은 슬라이드 번호 · 내보낸 HTML에서 **제목을 누르면 바로 이동**
 
@@ -192,7 +195,7 @@ style: |
 ---
 
 <!-- _class: chart -->
-<!-- _footer: '출처: [Bloomberg](https://ttnews.com/articles/oil-prices-trump-strike-iran) · [sidae.com](https://www.sidae.com/article/2026120112285183638) · [한국경제](https://www.hankyung.com/article/2026112616136) · [톱스타뉴스](https://www.topstarnews.net/news/articleView.html?idxno=16289505) · 이란·베네수엘라 상세는 [참고 1](#24) · [참고 2](#25)' -->
+<!-- _footer: '출처: [Bloomberg](https://ttnews.com/articles/oil-prices-trump-strike-iran) · [sidae.com](https://www.sidae.com/article/2026120112285183638) · [한국경제](https://www.hankyung.com/article/2026112616136) · [톱스타뉴스](https://www.topstarnews.net/news/articleView.html?idxno=16289505) · 이란·베네수엘라 상세는 [참고 1](#26) · [참고 2](#27)' -->
 
 ###### 금리 · 왜 올랐나
 
@@ -432,6 +435,22 @@ style: |
 # 세상을 읽는 이유
 
 맞히기 위해서가 아니라 **정하기 위해서**
+
+---
+
+<!-- _class: full -->
+<!-- _header: '' -->
+<!-- _paginate: false -->
+
+![](Resources/diagram-overview.png)
+
+---
+
+<!-- _class: full -->
+<!-- _header: '' -->
+<!-- _paginate: false -->
+
+![](Resources/infographic-numbers.png)
 
 ---
 
