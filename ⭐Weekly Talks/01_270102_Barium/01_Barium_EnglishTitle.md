@@ -10,6 +10,8 @@ title: 발표 제목
 	- Issue 2
 	- 수정했음★★★★
 - 내용 2
+	- asl;dkfjals;kdf
+	- asdflkjaslkdf
 - 내용 3
 
 ---
