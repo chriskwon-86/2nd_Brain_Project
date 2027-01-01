@@ -4,8 +4,8 @@ theme: default
 paginate: true
 title: 발표 제목
 ---
-# 제목 A
-- Topic 1
+# Sample 제목 A
+- Sample Topic 1
 	- Issue 1
 	- Issue 2
 - 내용 2
