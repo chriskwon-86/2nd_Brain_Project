@@ -4,14 +4,13 @@ theme: default
 paginate: true
 title: 발표 제목
 ---
-# Sample 제목 A ★★★
+# Sample 제목 A ★
 - Sample Topic 1
-	- Issue 1234234 
+	- Issue 1
 	- Issue 2
-	- 수정했음★★★★
 - 내용 2
-	- asl;dkfjals;kdf
-	- asdflkjaslkdf
+	- 11
+	- 22
 - 내용 3
 
 ---
