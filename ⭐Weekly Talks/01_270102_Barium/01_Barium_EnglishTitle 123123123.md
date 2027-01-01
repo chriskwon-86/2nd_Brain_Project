@@ -4,9 +4,9 @@ theme: default
 paginate: true
 title: 발표 제목
 ---
-# Sample 제목 A
+# Sample 제목 A 234234234
 - Sample Topic 1
-	- Issue 1
+	- Issue 1234234 
 	- Issue 2
 - 내용 2
 - 내용 3
